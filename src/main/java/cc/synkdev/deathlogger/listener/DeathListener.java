@@ -32,7 +32,7 @@ public class DeathListener implements Listener {
         } catch (Exception _) {
             //No data if using Spigot, as Server.getTPS() doesn't exist
         }
-        Death d = new Death(id, p.getUniqueId(), p.getLocation(), null, message, inv, System.currentTimeMillis(), p.getFoodLevel(), p.getSaturation(), p.getTotalExperience(), p.getPing(), tps);
+        Death d = new Death(id, p.getUniqueId(), p.getLocation(), null, message, inv, System.currentTimeMillis(), p.getFoodLevel(), p.getSaturation(), p.getLevel() + p.getExp(), p.getPing(), tps);
         FileManager.insert(d);
         if (ConfigManager.isOverrideVanillaMsgs()) {
             event.setDeathMessage(null);

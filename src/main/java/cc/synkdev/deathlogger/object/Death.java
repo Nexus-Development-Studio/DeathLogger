@@ -21,7 +21,7 @@ public class Death {
     private long unix;
     private int hunger;
     private float saturation;
-    private int xp;
+    private float xp;
     private int ping;
     private double tps;
 

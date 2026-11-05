@@ -57,7 +57,7 @@ public class FileManager {
                 if (d.getInv() != null) deathObj.put("drops", exportInventory(d.getInv()));
                 if (d.getHunger() != -1) deathObj.put("hunger", d.getHunger());
                 if (d.getSaturation() != -1.0f) deathObj.put("saturation", d.getSaturation());
-                if (d.getXp() != -1) deathObj.put("xp", d.getXp());
+                if (d.getXp() != -1f) deathObj.put("xp", d.getXp());
                 if (d.getPing() != -1) deathObj.put("ping", d.getPing());
                 if (d.getTps() != 0.0) deathObj.put("tps", d.getTps());
                 deaths.put(deathObj);
@@ -137,7 +137,7 @@ public class FileManager {
                     }
                     int hunger = death.has("hunger") ? death.getInt("hunger") : -1;
                     float saturation = death.has("saturation") ? death.getFloat("saturation") : -1.0f;
-                    int xp = death.has("xp") ? death.getInt("xp") : -1;
+                    float xp = death.has("xp") ? death.getFloat("xp") : -1.0f;
                     int ping = death.has("ping") ? death.getInt("ping") : -1;
                     double tps = death.has("tps") ? death.getDouble("tps") : 0.0;
                     core.getDeaths().add(new Death(id, uuid, loc, respawnLoc, message, inv, unix, hunger, saturation, xp, ping, tps));

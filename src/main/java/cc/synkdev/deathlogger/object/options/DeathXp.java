@@ -23,7 +23,10 @@ public class DeathXp extends RefundOption {
 
     @Override
     public void refund(Death d, Player p) {
-        if (d.getXp() == -1) return;
-        p.giveExp(d.getXp());
+        if (d.getXp() == -1f) return;
+        int level = (int) Math.floor(d.getXp());
+        float exp = d.getXp() - level;
+        p.setLevel(level);
+        p.setExp(exp);
     }
 }
