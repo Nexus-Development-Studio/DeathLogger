@@ -11,7 +11,7 @@ import cc.synkdev.deathlogger.object.options.DeathInvTake;
 import cc.synkdev.deathlogger.object.options.DeathLocation;
 import cc.synkdev.deathlogger.object.options.DeathXp;
 import cc.synkdev.kyori.adventure.text.Component;
-import cc.synkdev.nexuscore.bukkit.Lang;
+import cc.synkdev.nexuscore.bukkit.manager.Lang;
 import cc.synkdev.triumph.builder.item.ItemBuilder;
 import cc.synkdev.triumph.builder.item.SkullBuilder;
 import cc.synkdev.triumph.guis.Gui;

@@ -14,9 +14,10 @@ import cc.synkdev.deathlogger.object.Death;
 import cc.synkdev.faststats.ErrorTracker;
 import cc.synkdev.faststats.bukkit.BukkitContext;
 import cc.synkdev.faststats.data.Metric;
-import cc.synkdev.nexuscore.bukkit.Lang;
-import cc.synkdev.nexuscore.bukkit.NexusUtils;
-import cc.synkdev.nexuscore.components.NexusPlugin;
+import cc.synkdev.nexuscore.bukkit.manager.Lang;
+import cc.synkdev.nexuscore.bukkit.manager.NexusUtils;
+import cc.synkdev.nexuscore.bukkit.objects
+        .NexusPlugin;
 import lombok.Getter;
 import net.skinsrestorer.api.SkinsRestorer;
 import net.skinsrestorer.api.SkinsRestorerProvider;
@@ -95,7 +96,7 @@ public final class DeathLogger extends JavaPlugin implements NexusPlugin {
 
     @Override
     public String ver() {
-        return "3.6.4";
+        return "3.6.5-DEV";
     }
 
     @Override
@@ -106,11 +107,6 @@ public final class DeathLogger extends JavaPlugin implements NexusPlugin {
     @Override
     public String prefix() {
         return prefix;
-    }
-
-    @Override
-    public String lang() {
-        return "https://synkdev.cc/storage/translations/lang-pld/DeathLogger/lang-dl.json";
     }
 
     @Override

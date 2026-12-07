@@ -6,7 +6,7 @@ import cc.synkdev.deathlogger.object.options.DeathHunger;
 import cc.synkdev.deathlogger.object.options.DeathInv;
 import cc.synkdev.deathlogger.object.options.DeathLocation;
 import cc.synkdev.deathlogger.object.options.DeathXp;
-import cc.synkdev.nexuscore.bukkit.Lang;
+import cc.synkdev.nexuscore.bukkit.manager.Lang;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.Location;
