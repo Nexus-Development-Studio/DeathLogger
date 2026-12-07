@@ -96,7 +96,7 @@ public final class DeathLogger extends JavaPlugin implements NexusPlugin {
 
     @Override
     public String ver() {
-        return "3.6.5-DEV";
+        return "3.6.5";
     }
 
     @Override
