@@ -33,12 +33,23 @@ public class FileManager {
     public static void load() {
         if (oldFile.exists()) {
             importOld();
+            saveAll();
         }
         if (!folder.exists()) {
             //noinspection ResultOfMethodCallIgnored
             folder.mkdirs();
         }
         readAll();
+    }
+
+    private static void saveAll() {
+        for (UUID uuid : Util.getPlayersDeaths().keySet()) {
+            try {
+                Files.writeString(getPlayerFile(uuid).toPath(), exportMap(uuid).toString(2));
+            } catch (IOException e) {
+                throw new RuntimeException(e);
+            }
+        }
     }
 
     public static File getPlayerFile(UUID uuid) {
