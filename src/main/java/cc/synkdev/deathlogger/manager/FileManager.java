@@ -31,13 +31,15 @@ public class FileManager {
     private static final File folder = new File(core.getDataFolder(), "players");
 
     public static void load() {
-        if (oldFile.exists()) {
-            importOld();
-            saveAll();
-        }
         if (!folder.exists()) {
             //noinspection ResultOfMethodCallIgnored
             folder.mkdirs();
+        }
+        if (oldFile.exists()) {
+            importOld();
+            saveAll();
+            if (!oldFile.delete()) oldFile.deleteOnExit();
+            Util.log(core.prefix() + "Successfully imported old playerdata.json file to new format.");
         }
         readAll();
     }
