@@ -53,7 +53,7 @@ public class MainCommand extends BaseCommand {
     public void onReload(CommandSender sender) {
         ConfigManager.init(core);
         NexusUtils.initLang(core, core.localLangMap, ConfigManager.getLang());
-        FileManager.read();
+        FileManager.load();
         sender.sendMessage(ChatColor.GREEN + Lang.translate("reloaded", core));
     }
 

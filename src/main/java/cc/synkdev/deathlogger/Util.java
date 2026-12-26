@@ -62,6 +62,7 @@ public class Util {
     }
 
     public static void sendMessage(Player p, String msg, String... placeholders) {
+        if (p == null) return;
         p.sendMessage(core.prefix()+translate(msg, placeholders));
     }
 

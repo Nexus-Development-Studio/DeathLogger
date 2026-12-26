@@ -50,8 +50,7 @@ public final class DeathLogger extends JavaPlugin implements NexusPlugin {
 
         ConfigManager.init(this);
 
-        FileManager.create();
-        FileManager.read();
+        FileManager.load();
         NexusUtils.initLang(this, localLangMap, ConfigManager.getLang());
 
         BukkitCommandManager bcm = new BukkitCommandManager(this);
@@ -96,7 +95,7 @@ public final class DeathLogger extends JavaPlugin implements NexusPlugin {
 
     @Override
     public String ver() {
-        return "3.6.5";
+        return "3.7.0-DEV";
     }
 
     @Override
